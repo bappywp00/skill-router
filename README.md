@@ -35,13 +35,13 @@ This pack was rebuilt from a real daily workflow and then improved beyond it:
 
 ### Claude Code
 ```bash
-git clone https://github.com/YOUR-USERNAME/skill-router.git
+git clone https://github.com/bappywp00/skill-router.git
 cp -r skill-router/skills/* ~/.claude/skills/
 ```
 
 ### OpenCode
 ```bash
-git clone https://github.com/YOUR-USERNAME/skill-router.git
+git clone https://github.com/bappywp00/skill-router.git
 cp -r skill-router/skills/* ~/.config/opencode/skills/
 ```
 
